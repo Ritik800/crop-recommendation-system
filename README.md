@@ -1,4 +1,4 @@
-# 🌾 Farmer Crop Recommendation System
+# 🌾 Crop Recommendation System
 
 ## Overview
 
@@ -37,7 +37,7 @@ The dataset contains over **2,200 agricultural records** with the following feat
 
 ### Target Variable
 
-* Recommended Crop
+* Label
 
 ---
 
@@ -48,33 +48,7 @@ The dataset contains over **2,200 agricultural records** with the following feat
 * NumPy
 * Scikit-learn
 * Streamlit
-* Joblib
-
----
-
-## Project Structure
-
-```text
-crop-recommendation-system/
-│
-├── app.py
-├── recommender.py
-├── crop_model.pkl
-├── label_encoder.pkl
-├── requirements.txt
-├── README.md
-│
-├── algorithms/
-├── data/
-├── models/
-├── utils/
-│
-└── images/
-    ├── input_interface.png
-    └── output_interface.png
-```
-
----
+  
 
 ## Model Information
 
@@ -82,47 +56,6 @@ crop-recommendation-system/
 
 The model was trained on 2,200+ agricultural records and used to recommend crops based on environmental and soil parameters.
 
----
-
-## Application Preview
-
-### Input Interface
-
-![Input Interface](images/input_interface.png)
-
-### Prediction Output
-
-![Prediction Output](images/output_interface.png)
-
----
-
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/SoumyMittal/crop-recommendation-system.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd crop-recommendation-system
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the Streamlit application:
-
-```bash
-streamlit run app.py
-```
-
----
 
 ## Future Improvements
 
@@ -136,15 +69,6 @@ streamlit run app.py
 
 ## Author
 
-**Soumy Mittal**
+**Ritik Mahale**
+CDAC BDA
 
-B.Tech Artificial Intelligence & Data Science
-Amrita Vishwa Vidyapeetham
-
-### Interests
-
-* Machine Learning
-* Data Science
-* Computer Vision
-* Scientific Computing
-* Embedded Systems & IoT
