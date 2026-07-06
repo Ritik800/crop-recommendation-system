@@ -13,7 +13,7 @@ from data.crop_info import crop_info
 # =========================
 
 st.set_page_config(
-    page_title="Smart Crop Recommendation System",
+    page_title="Crop Recommendation System",
     page_icon="🌾",
     layout="centered"
 )
@@ -30,7 +30,7 @@ recommender = crop_recommender.CropRecommender()
 # TITLE
 # =========================
 
-st.title("🌾 Smart Crop Recommendation System")
+st.title("🌾  Crop Recommendation System")
 
 st.write(
     "Enter soil and environmental conditions to get the best crop recommendations."
@@ -178,5 +178,5 @@ if st.button("🌱 Get Crop Recommendation"):
 # =========================
 
 st.caption(
-    "Smart Farmer Crop Recommendation System using Machine Learning, OOP, and DSA"
+    "Crop Recommendation System using Machine Learning."
 )
